@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="./gabriel-ferreira-banner-1200x300.png" alt="Gabriel Ferreira - Java & QA Automation" width="100%" />
+</p>
+
+
+
 ### Olá, eu sou o Gabriel Ferreira 👋
 
 💻 **QA Automation & Java Developer** | Construindo automações de testes (E2E e APIs) e projetos práticos em Java.
